@@ -1,7 +1,6 @@
-# Look and feel corporate identity
+# Review opdrachtgever
 
-## Sprint review - Feedback 
-We hebben vandaag de sprint review gehad met onze opdrachtgever van de OBA.
+## Feedback
 
 
 

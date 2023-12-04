@@ -17,7 +17,7 @@ In deze wiki laten we onze werkwijze zien en ons werkproces. Klik hieronder op d
 
 ## Versiebeheer
 - Sprint 4 (Huidige)
-- [Sprint 3 & 2](https://github.com/OvenMagnetron/oba)
+- [Sprint 3 & 2](https://github.com/OvenMagnetron/fix-the-flow-interactive-website/wiki)
 
 
 
